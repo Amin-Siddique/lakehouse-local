@@ -24,7 +24,7 @@ Open http://localhost:8888 and start writing SQL.
 | "I want to learn Databricks but it costs $$$" | Free, runs on your laptop |
 | "I need to test dbt models before pushing to prod" | Full Delta Lake locally |
 | "CI/CD needs a Spark environment" | Docker-based, runs in GitHub Actions |
-| "I'm preparing for data engineering interviews" | Practice real Spark problems |
+| "I'm preparing for data engineering interviews" | Use with [data-eng-problems](https://github.com/Amin-Siddique/data-eng-problems) |
 
 ## Quick Start
 
